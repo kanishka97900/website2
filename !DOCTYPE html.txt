@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1<javascript variables</h1>
+
+<p>in this example, x,y, and z are variables.</p>
+
+<p id="demo"></p>
+<p id="demo2"></p>
+
+<script>
+let x=4;
+let y=6;
+let z= x+y;
+let z= x_y;
+
+document.getElementById("demo1").innerHTML="the value of z is" +z;
+document.getElementById("demo2").innerHTML="the value of a is " +a;
+</script>
+
+</body>
+</html>

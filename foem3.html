@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Creation</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return alert_msg()">
+    Name:
+    <input type="text" id="name"><br><br>
+
+    Gender:
+     <input type="radio" name="gender" value="male">male
+
+     <input type="radio" name="gender" value="female">female<br><br>
+
+
+     Email:
+    <input type="email" id="email"><br><br>
+
+    Phone Number:
+    <input type="text" id="phone_number"><br><br>
+
+    Password:
+    <input type="password" id="password"><br><br>
+
+    <input type="submit" value="Register">
+</form>
+
+<p id "demo"> welcome </p>
+
+<button onclick="changetext()">change text</button><br><br>
+
+<script>
+function alert_msg() {
+
+    // Name validation
+    if (document.getElementById("name").value.trim() === "") {
+        alert("Enter your name");
+        return false;
+    }
+
+    // Email validation
+    let em = document.getElementById("email").value.trim();
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+
+    if (em === "" || !emailPattern.test(em)) {
+        alert("Enter a valid email ID");
+        return false;
+    }
+
+    // Phone number validation
+    let phone = document.getElementById("phone_number").value.trim();
+
+    let phonePattern =/ ^(?:\+91|91|0)?[6-9]\d{9}$
+
+    if (phone === "" || !phonePattern.test(phone)) {
+        alert("Enter a valid phone number");
+        return false;
+    }
+
+    // Password validation
+    if (document.getElementById("password").value.trim() === "") {
+        alert("Enter your password");
+        return false;
+    }
+
+    alert("You have entered all the details");
+    return true;
+}
+
+function changetext(){
+document.getElementById("demo").style.color="red";
+
+document.getElementById("demo").style.fontSize="30px";
+
+document.getElementById("demo").inner HTML="welcome to computer technology";
+
+
+}
+</script>
+
+</body>
+</html>

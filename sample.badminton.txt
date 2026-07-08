@@ -1,0 +1,51 @@
+<html lang="en">
+
+<head>
+<h1 style="color:blue; text-align:center;font-size:46px;font-family:georigia;background-color:white"> SPORT ACADEMY</h1>
+<h2> BADMINTON</h2>
+</head>
+
+<body bgcolor="lavender">
+<img src="badminton.webp", width="500", height="500">
+welcome
+<ul>
+<li>singles</li>
+<li>doubles</li>
+</ul>
+
+<ol>1 history
+<ol>2 rules
+<ol>3 equipments
+<li>shuttlecork</li>
+<li>racquet</li>
+<li>shoes</li>
+<li>outfit<li>
+</ol>
+
+<table border="black">
+<tr>
+<th>s.no</th>
+<th>sport</th>
+<th>player name</th>
+<th>totalpoint</th>
+<th>scored point</th>
+<th>position</th>
+
+<tr>
+<td>1</td>
+<td>badminton</td>
+<td>rashel</td>
+<td>22</td>
+<td>22</td>
+<td>winner</td>
+<tr>
+<td>2</td>
+<td>badminton</td>
+<td>kevin</td>
+<td>22</td>
+<td>19</td>
+<td>runner</td>
+
+</body>
+
+</html>

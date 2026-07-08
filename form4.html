@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Creation</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return alert_msg()">
+    Name:
+    <input type="text" id="name"><br><br>
+
+    Gender:
+    <input type="radio" name="gender" value="Male"> Male
+    <input type="radio" name="gender" value="Female"> Female
+    <br><br>
+
+    Email:
+    <input type="email" id="email"><br><br>
+
+    Phone Number:
+    <input type="text" id="phone_number"><br><br>
+
+    Password:
+    <input type="password" id="password"><br><br>
+
+    <input type="submit" value="Register">
+</form>
+
+<br>
+
+<p id="demo">Welcome</p>
+
+<button type="button" onclick="changetext()">Change Text</button>
+
+<script>
+function alert_msg() {
+
+    // Name validation
+    if (document.getElementById("name").value.trim() === "") {
+        alert("Enter your name");
+        return false;
+    }
+
+    // Gender validation
+    let gender = document.querySelector('input[name="gender"]:checked');
+    if (!gender) {
+        alert("Please select your gender");
+        return false;
+    }
+
+    // Email validation
+    let em = document.getElementById("email").value.trim();
+    let emailPattern = /^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/;
+
+    if (em === "" || !emailPattern.test(em)) {
+        alert("Enter a valid email ID");
+        return false;
+    }
+
+    // Phone number validation (Indian)
+    let phone = document.getElementById("phone_number").value.trim();
+    let phonePattern = /^(?:\+91|91|0)?[6-9]\d{9}$/;
+
+    if (phone === "" || !phonePattern.test(phone)) {
+        alert("Enter a valid phone number");
+        return false;
+    }
+
+    // Password validation
+    if (document.getElementById("password").value.trim() === "") {
+        alert("Enter your password");
+        return false;
+    }
+
+    alert("You have entered all the details");
+    return true;
+}
+
+function changetext() {
+    let demo = document.getElementById("demo");
+    demo.style.color = "red";
+    demo.style.fontSize = "30px";
+    demo.innerHTML = "Welcome to Computer Technology";
+}
+</script>
+
+</body>
+</html>
